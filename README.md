@@ -138,7 +138,7 @@ The complete file is [`examples/run.py`](examples/run.py). Never put your token 
 
 ## Pricing
 
-Pay per result: **$6.00 per 1,000 job postings** (that is $0.006 per posting), plus a start fee of $0.0025 per GB of run memory per run (the Actor runs on 4 GB by default, so about $0.01 per run). You pay only for the results saved to the dataset. These are the free-plan prices; paid Apify plans get lower ones. Apify's free plan includes monthly credits, enough to try it on a few hundred results. Prices are those shown on the [Store page](https://apify.com/bibian/cadremploi-jobs-scraper) when this guide was written (17 November 2026); the Store page is the reference.
+Pay per result: **$6.00 per 1,000 job postings** (that is $0.006 per posting), plus a start fee of $0.0025 per GB of run memory per run (the Actor runs on 4 GB by default, so about $0.01 per run). You pay only for the results saved to the dataset. These are the free-plan prices; paid Apify plans get lower ones. Apify's free plan includes monthly credits, enough to try it on a few hundred results. Prices are those shown on the [Store page](https://apify.com/bibian/cadremploi-jobs-scraper) on 29 December 2026; the Store page is the reference.
 
 ## Limits and honest notes
 
