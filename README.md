@@ -1,6 +1,6 @@
 # How to Scrape Cadremploi: Executive Jobs in France (Salary, Contract Type, Full Description)
 
-> **Run it now, no code: [cadremploi-jobs-scraper on the Apify Store](https://apify.com/bibian/cadremploi-jobs-scraper)** &nbsp;|&nbsp; $2.00 per 1,000 job postings &nbsp;|&nbsp; no login, no API key
+> **Run it now, no code: [cadremploi-jobs-scraper on the Apify Store](https://apify.com/bibian/cadremploi-jobs-scraper)** &nbsp;|&nbsp; $6.00 per 1,000 job postings &nbsp;|&nbsp; no login, no API key
 
 Cadremploi is France's leading job board for executives and managers (the "cadres"). It has no public export and no official API for third parties. This guide shows how to scrape Cadremploi executive jobs in France as clean structured data: title, company, city and region, salary range, contract type, publication and expiry dates, and the full description. It uses a free-to-try Apify Actor, from the console or from code, with no login and no API key.
 
@@ -138,7 +138,7 @@ The complete file is [`examples/run.py`](examples/run.py). Never put your token 
 
 ## Pricing
 
-Pay per result: **$2.00 per 1,000 job postings** (that is $0.002 per posting), plus a start fee of $0.0025 per GB of run memory per run (the Actor runs on 4 GB by default, so about $0.01 per run). You pay only for the results saved to the dataset. These are the free-plan prices; paid Apify plans get lower ones. Apify's free plan includes monthly credits, enough to try it on a few hundred results. Prices are those shown on the [Store page](https://apify.com/bibian/cadremploi-jobs-scraper) when this guide was written (17 November 2026); the Store page is the reference.
+Pay per result: **$6.00 per 1,000 job postings** (that is $0.006 per posting), plus a start fee of $0.0025 per GB of run memory per run (the Actor runs on 4 GB by default, so about $0.01 per run). You pay only for the results saved to the dataset. These are the free-plan prices; paid Apify plans get lower ones. Apify's free plan includes monthly credits, enough to try it on a few hundred results. Prices are those shown on the [Store page](https://apify.com/bibian/cadremploi-jobs-scraper) when this guide was written (17 November 2026); the Store page is the reference.
 
 ## Limits and honest notes
 
